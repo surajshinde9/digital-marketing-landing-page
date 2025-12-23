@@ -1,0 +1,158 @@
+/* MAIN SECTION */
+.pricing {
+  width: 100%;
+  padding: 100px 20px;
+  background: #f8f9fb;               /* soft Apple-style background */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* CONTAINER */
+.container {
+  width: 100%;
+  max-width: 1200px;                 /* keeps it centered */
+  margin: 0 auto;
+}
+
+/* TITLE */
+.pricing h2 {
+  font-size: 44px;
+  font-weight: 700;
+  color: #0f0f0f;
+  margin-bottom: 12px;
+}
+
+/* SUBTITLE */
+.subtitle {
+  font-size: 18px;
+  color: #000000;
+  margin-bottom: 60px;
+  max-width: 600px;
+  line-height: 1.5;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* CARDS WRAPPER — CENTERED GRID */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+  width: 100%;
+  max-width: 1100px;
+  justify-items: center;              /* center cards */
+}
+
+/* CARD (APPLE STYLE) */
+.card {
+  width: 100%;
+  max-width: 330px;
+  padding: 40px;
+  border-radius: 22px;
+  background: white;
+  box-shadow: 0px 8px 28px rgba(0,0,0,0.08);
+  border: 1px solid #e5e7eb;
+  transition: all 0.28s ease;
+  position: relative;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0px 12px 40px rgba(0,0,0,0.12);
+}
+
+/* MOST POPULAR CARD */
+.popular {
+  background: #eef2ff;
+  border: 1px solid #c7d2fe;
+  transform: scale(1.05);
+}
+
+/* BLUE BADGE */
+.badge {
+  position: absolute;
+  top: -12px;
+  right: 20px;
+  background: #2563eb;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* CARD HEADINGS */
+.card h3 {
+  font-size: 26px;
+  margin-bottom: 15px;
+  font-weight: 600;
+  color: black;
+}
+
+/* PRICE */
+.price {
+  font-size: 38px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #111;
+}
+
+.price span {
+  font-size: 17px;
+  color: #888;
+}
+
+/* FEATURES LIST */
+.card ul {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0 35px;
+}
+
+.card ul li {
+  font-size: 16px;
+  color: #444;
+  margin: 10px 0;
+  border-bottom: 1px solid #e5e5e5;
+  padding-bottom: 10px;
+}
+
+/* BUTTONS */
+.btn,
+.btnPrimary {
+  width: 100%;
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn {
+  background: #f3f4f6;
+  color: #333;
+}
+
+.btn:hover {
+  background: #e5e7eb;
+}
+
+.btnPrimary {
+  background: #2563eb;
+  color: white;
+}
+
+.btnPrimary:hover {
+  background: #1d4ed8;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1000px) {
+  .cards {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+}

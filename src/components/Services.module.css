@@ -1,0 +1,52 @@
+.services {
+  padding: 100px 60px;
+  background: #ffffff;
+  text-align: center;
+  
+}
+
+.services h2 {
+  font-size: 42px;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 60px;
+  letter-spacing: -0.5px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 35px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.card {
+  background: #fafafa;
+  border-radius: 20px;
+  padding: 35px 25px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  text-align: left;
+  border: 1px solid #eee;
+
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+  background: #ffffff;
+}
+
+.card h3 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: #444;
+  font-size: 16px;
+  line-height: 1.6;
+}

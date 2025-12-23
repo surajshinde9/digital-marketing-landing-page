@@ -1,0 +1,99 @@
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 120px 80px;
+
+  /* Apple light gradient */
+  background: linear-gradient(180deg, #ffffff 0%, #f5f5f7 100%);
+}
+
+.content {
+  max-width: 50%;
+}
+
+.content h1 {
+  font-size: 56px;
+  font-weight: 700;
+  color: #111;
+  letter-spacing: -1px;
+  line-height: 1.15;
+  margin-bottom: 25px;
+  background: linear-gradient(90deg,
+      #007aff,
+      #5856d6,
+      #af52de,
+      #ff2d55,
+      #ff9500
+  );
+  background-clip: text;
+  -webkit-background-clip: text; /* Chrome/Safari */
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+.content p {
+  font-size: 20px;
+  color: #444;
+  line-height: 1.7;
+  margin-bottom: 40px;
+}
+
+/* Buttons container */
+.buttons {
+  display: flex;
+  gap: 18px;
+}
+
+/* Primary Apple-style blue button */
+.primaryBtn {
+  padding: 14px 32px;
+  background: #0071e3;        /* Apple Blue */
+  border: none;
+  color: white;
+  border-radius: 12px;
+
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+
+  transition: all 0.25s ease-in-out;
+}
+
+.primaryBtn:hover {
+  background: #0a84ff;       /* iOS bright blue */
+  transform: scale(1.04);
+}
+
+/* Secondary frosted-glass outline button */
+.secondaryBtn {
+  padding: 14px 32px;
+  background: rgba(255, 255, 255, 0.3);
+  border: 1.5px solid #0071e3;
+  color: #0071e3;
+  border-radius: 12px;
+
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+
+  backdrop-filter: saturate(180%) blur(20px);
+  transition: all 0.25s ease-in-out;
+}
+
+.secondaryBtn:hover {
+  background: rgba(0, 113, 227, 0.08);
+  transform: scale(1.04);
+}
+
+/* Apple-style image sizing */
+.imageBox img {
+  width: 480px;
+  filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.15));
+  border-radius: 20px;
+  transition: 0.4s ease;
+}
+
+.imageBox img:hover {
+  transform: translateY(-8px);
+}
