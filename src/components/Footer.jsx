@@ -34,9 +34,9 @@ export default function Footer() {
         <div className={styles.social}>
           <h3>Follow Us</h3>
           <div className={styles.icons}>
-            <a href="#"><img src="/icons/facebook.svg" alt="fb" /></a>
-            <a href="#"><img src="/icons/instagram.svg" alt="insta" /></a>
-            <a href="#"><img src="/icons/linkedin.svg" alt="linkedin" /></a>
+            <a href="#"><img src="/113369-facebook-111206-109710-.jpg" alt="fb" /></a>
+            <a href="#"><img src="/Instagram_icon.png.webp" alt="insta" /></a>
+            <a href="#"><img src="/li.png" alt="linkedin" /></a>
           </div>
         </div>
       </div>

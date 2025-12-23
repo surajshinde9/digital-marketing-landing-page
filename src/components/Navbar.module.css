@@ -3,80 +3,82 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 14px 40px;
-  
-  /* Apple-style frosted glass */
-  background: rgba(255, 255, 255, 0.6);
-  backdrop-filter: saturate(180%) blur(20px);
-
-  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
-  
+  padding: 18px 20px;
+  background: linear-gradient(90deg, #b3d4ff, #d7b3ff, #ffb3b3, #ffe0b3);
   position: sticky;
   top: 0;
   z-index: 100;
-  background: linear-gradient(90deg,
-      #bbdcff,
-      #c7c6ff,
-      #e9bcff,
-      #ffb1bf,
-      #ffe6c3
-  );
-  
+  flex-wrap: wrap;   /* IMPORTANT FOR MOBILE */
 }
 
 .logo {
   font-size: 22px;
-  font-weight: 600;
-  letter-spacing: -0.5px;
+  font-weight: 700;
   color: #111;
+  white-space: nowrap;
 }
 
 .rightMenu {
   display: flex;
   align-items: center;
-  gap: 35px;
+  gap: 25px;
 }
 
 .menu {
   display: flex;
-  gap: 26px;
+  gap: 20px;
   list-style: none;
-  margin: 0;
-  padding: 0;
 }
 
 .menu li a {
   text-decoration: none;
   color: #333;
-  font-weight: 400;
-  font-size: 15px;
-  padding-bottom: 2px;
-  transition: 0.2s ease;
-  border-bottom: 2px solid transparent;
-}
-
-/* Apple subtle hover line */
-.menu li a:hover {
-  color: #000;
-  border-bottom: 2px solid #000;
+  font-weight: 500;
+  white-space: nowrap;
 }
 
 .btn {
-  padding: 10px 20px;
-  background: #0071e3;     /* Apple Blue */
-  border: none;
+  padding: 8px 16px;
+  background-color: #0070f3;
   color: white;
-  border-radius: 10px;
-
-  font-weight: 500;
-  font-size: 15px;
+  border-radius: 8px;
+  border: none;
   cursor: pointer;
-
-  transition: all 0.2s ease-in-out;
+  font-weight: 600;
+  white-space: nowrap;
 }
 
-/* Apple hover style */
 .btn:hover {
-  background: #0a84ff;
-  transform: scale(1.03);
+  opacity: 0.85;
+}
+
+/* -------------------------------- */
+/* MOBILE RESPONSIVE FIX            */
+/* -------------------------------- */
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 15px;
+  }
+
+  .rightMenu {
+    width: 100%;
+    justify-content: space-between;
+    margin-top: 10px;
+  }
+
+  .menu {
+    gap: 12px;
+  }
+
+  .menu li a {
+    font-size: 14px;
+  }
+
+  .btn {
+    padding: 6px 12px;
+    font-size: 14px;
+  }
 }
